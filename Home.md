@@ -1,3 +1,4 @@
 # Index of current pages:
 
-1. Memory management (link to come within a sec).
+1. [Memory management](https://github.com/trillek/entropy/wiki/Memory-Management-Specifications)
+2. Filesystem (no page yet)
