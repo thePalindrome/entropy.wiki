@@ -12,4 +12,4 @@ The memory management should be able to perform the following tasks:
 
 ## Specifications:
 
-* All pages are 512 words in size. Note that this is equal to the amount of words on a sector, on a floopy. Meaning that exchanging data between the two will be easy.
+* All pages are 512 words in size. Note that this is equal to the amount of words on a sector, on a floppy. Meaning that exchanging data between the two will be easy.
