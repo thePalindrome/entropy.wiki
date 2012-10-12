@@ -1,5 +1,11 @@
 # Memory Management Specifications.
 
+## Ideas:
+
+* Swapping pages is hard because it means that every process needs to be able to handle the location of it's memory being changed in the middle of executing. It is unlikely that a page can be swapped back to the same location in memory. This is why I have not implemented swapping.
+* Defragmentation is hard for the same reason. I have however implemented garbage collecting in the form of fn_clear_process , which frees all memory belonging to that process.
+* The process manager should start processes by doing a fn_request_memory to allocate enough memory for the whole process, even if it's larger than one page. Processes can then call fn_request_page to allocate more memory if they need it, fn_free_page if they no longer need it. They can also call fn_request_memory if they really need several pages in a row, this should be used only if necessary though. When processes are ended, fn_clear_process can be used to make sure all pages used by that process are freed again. fn_clear_page and fn_copy_page are just utilities.
+
 ## Function:
 
 The memory management should be able to perform the following tasks:
