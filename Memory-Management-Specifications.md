@@ -1,16 +1,6 @@
 # Memory Management Specifications.
 
 ## Ideas:
-`XOR A, A`
-`XOR A, A`
-`XOR A, A`
-`XOR A, A`
-`XOR A, A`
-`XOR A, A`
-`XOR A, A`
-`XOR A, A`
-`XOR A, A`
-
 
 * Swapping pages is hard because it means that every process needs to be able to handle the location of it's memory being changed in the middle of executing. It is unlikely that a page can be swapped back to the same location in memory. This is why I have not implemented swapping.
 * Defragmentation is hard for the same reason. I have however implemented garbage collecting in the form of fn_clear_process , which frees all memory belonging to that process.
