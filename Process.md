@@ -2,7 +2,7 @@ This article is a stub.
 
 # What is a process?
 
-Processes are programs that have been loaded into memory and have run at least once. This means they are no longer relocatable, as they now depend on their location.
+A process is a program that has been loaded into memory, has been relocated and has run at least once. This means it is no longer relocatable, as it now depends on its location.
 
 # What a process looks like:
 
