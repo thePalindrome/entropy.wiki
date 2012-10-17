@@ -1,6 +1,13 @@
+This article is a stub.
+
 # What is a process?
 
-Lorem ipsum and all that...in short - nothing interesting here, yet.
+Processes are programs that have been loaded into memory and have run at least once. This means they are no longer relocatable, as they now depend on their location.
 
 # What a process looks like:
-...
+
+* CODE and DATA - Usually, data is placed after code, this is however not always the case. 
+* STACK space - This starts at the end of code&data and ends at the last word of the memory page. This is always at least 16 words long and at most 511+16=527 words long.
+* ALLOCATED MEMORY - This is located at arbitrary places in memory. A process starts out without and can then allocate memory as needed. As this is done, the process will also learn where this is located.
+
+Metadata for processes is stored in the kernel. Stack space always has 16 words more than the program intended, to be used only by the kernel.
