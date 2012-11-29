@@ -1,8 +1,1 @@
-# Index of current pages:
-
-## Kernel core functionality:
-1. [Memory management](https://github.com/trillek/entropy/wiki/Memory-Management)
-2. [Filesystem](https://github.com/trillek/entropy/wiki/Filesystem)
-
-## Kernel program types:
-3. [Process](https://github.com/trillek/entropy/wiki/Process) | [Program](https://github.com/trillek/entropy/wiki/Program) | [Library](https://github.com/trillek/entropy/wiki/Library)
+Please review scope doc for information pertaining to the kernel. [Entropy Scope Document](https://docs.google.com/document/d/1ttAIRbhuKciHGXIRUeiN0tEQt7Mm-lD9IVidzwFGz4g/edit#)
