@@ -37,6 +37,6 @@ To run entropy without python, follow these steps:
 6. Check the running checkbox to boot entropy  
 
 ## Editing
-To edit the source files of entropy, you can use your preferred.  
+To edit the source files of entropy, you can use your preferred text editor.  
 We recommend notepad++ however. There is a user-defined style available on this repo in /tools/dcpu16.xml.  
 To include this style in notepad++, go to Language > Define your language... > Import and select the file.
